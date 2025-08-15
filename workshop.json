@@ -1,0 +1,8 @@
+{
+  "WorkshopId": 3253024291,
+  "Title": "FearMyGlimmer!",
+  "Description": "Through the arena, echoes of the past,\nWhere shadows of battles forever cast.\nA fighter stands, his gaze afar,\nMarked by each contender, every scar.\n\nFeet tread softly on the ground,\nWhere many foes in defeat are found.\nWith each step, a tale unfolds,\nOf courage, strength, and hearts of gold.\n\nEyes that burn with fierce intent,\nA storm of power never spent.\nEnemies quiver in their place,\nAs he strides with daunting grace.\n\nVictory's mantle on his shoulders drapes,\nFrom the fiercest clashes, narrow escapes.\nYet humbly he walks, not with disdain,\nFor he knows the weight of others' pain.\n\nIn the silence of his triumph's roar,\nHe honors those who came before.\nA warrior's path, lined with respect,\nFor every contender, he won't forget.\n\nFear he casts with every stride,\nA legend known both far and wide.\nFor in his presence, shadows cower,\nThe mark of an unstoppable power.\n\n____________________________________________________\u000b\nWith every greedy hunter taken down you will awake fear in those to come, multipling the base chance of an attack by\n((glimmer - fear) / glimmer * 100)%\nwith a minimum of 1%.\nHowever as time passes your deeds are slowly forgotten and with every 10000 turns gone by \nyou loose 1 fear.",
+  "Tags": "Script,Balance",
+  "Visibility": "0",
+  "ImagePath": "preview.png"
+}
