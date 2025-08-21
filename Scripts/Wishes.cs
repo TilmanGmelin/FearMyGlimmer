@@ -1,28 +1,39 @@
-using XRL.Wish;
+using ConsoleLib.Console;
+using Qud.UI;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Reflection;
+using System.Text;
 using XRL;
+using XRL.Core;
+using XRL.Language;
+using XRL.Messages;
+using XRL.Rules;
 using XRL.UI;
-using FearMyGlimmer.Parts;
+using XRL.UI.Framework;
+using XRL.Wish;
+using XRL.World;
+using XRL.World.Capabilities;
 using XRL.World.Parts;
+using XRL.World.Parts.Mutation;
+using FearMyGlimmer;
+using HarmonyLib;
 
 [HasWishCommand]
 public class FearMyGlimmerWishHandler
 {
-  // Handles "testwish" with nothing else! (no string param)
-  [WishCommand(Command = "FearMyGlimmer")]
-  public static void TestWishHandler()
-  {
-	int glimmer = ((FearMyGlimmer.Parts.FearMyGlimmerPart)The.Player.GetPart("FearMyGlimmerPart")).fear;
-	if (glimmer == null)
-		Popup.Show("ops");
-		
-    Popup.Show(glimmer + " fear");
-     // if we return void, it assumes we handled it
-  }
   
   [WishCommand(Command = "mutateMe")]
   public static void TestWishHandler2()
   {
 	Leveler.RapidAdvancement(3, The.Player);
+  }
+
+  [WishCommand(Command = "fearMe")]
+  public static void TestWishHandler122()
+  {
+	The.Player.Statistics["HM"]._Value += 50;
   }
   
   [WishCommand(Command = "tilmutant")]
